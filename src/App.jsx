@@ -723,7 +723,7 @@ color: '#e3f6ff',
                 paddingBottom: 4,
               }}
             >
-              Team Members
+              Project By - 
             </h3>
             <ul
   style={{
@@ -735,13 +735,6 @@ color: '#e3f6ff',
   }}
 >
   <li>• Abhijeet Satyarthy</li>
-  <li>• S. Sanjeeshwar</li>
-  <li>• Jaya Ram</li>
-  <li>• Gilvert Calvin</li>
-  <li>• Devansh Khanna</li>
-  <li>• Chandra Sekhar Reddy</li>
-  <li>• Shaan Katoch</li>
-  <li>• Gokul R</li>
 </ul>
 
           </div>
